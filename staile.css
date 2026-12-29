@@ -717,7 +717,7 @@ main {
 
   .main_o button:nth-child(1),
   .oj {
-    position: static;
+   display: none;
   }
 
   .main_u {
@@ -726,11 +726,7 @@ main {
     text-align: center;
   }
 
-  .main_u img {
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-  }
+
 
 
   .section5 {
