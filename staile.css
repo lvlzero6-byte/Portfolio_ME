@@ -466,8 +466,8 @@ main {
 
 @media (max-width: 1120px) {
   .section1 {
-    padding: 0 36px 48px;
     height: auto;
+    padding: 0 36px 48px;
   }
 
   nav {
@@ -475,11 +475,21 @@ main {
     height: auto;
     padding: 14px 24px;
     justify-content: space-between;
+    align-items: center;
   }
 
   .nav_l {
     padding: 0;
-    gap: 28px;
+    gap: 24px;
+    flex-wrap: nowrap;
+  }
+
+  .nav_l p {
+    white-space: nowrap;
+  }
+
+  .nav_r {
+    flex-shrink: 0;
   }
 
   main {
@@ -495,9 +505,14 @@ main {
     width: 45%;
   }
 
+  .quti_r {
+    width: 50%;
+  }
+
   .quti_r img {
-    max-width: 100%;
+    width: 100%;
     height: auto;
+    display: block;
   }
 
   .main_o {
@@ -515,15 +530,20 @@ main {
 
 @media (max-width: 768px) {
   .section1 {
-    padding: 0 16px 40px;
     height: auto;
+    padding: 0 16px 40px;
   }
+
 
   nav {
     width: 100%;
     height: auto;
     padding: 10px 12px;
-    border-radius: 0 0 10px 10px;
+    border-radius: 0 0 12px 12px;
+    background: rgba(42, 42, 42, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: none;
+    display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
@@ -531,10 +551,13 @@ main {
 
   .nav_l {
     padding: 0;
-    gap: 12px;
+    gap: 6px;
+    display: flex;
+    align-items: center;
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
   }
 
   .nav_l::-webkit-scrollbar {
@@ -543,25 +566,33 @@ main {
 
   .nav_l p {
     font-size: 12.5px;
+    padding: 6px 9px;
+    border-radius: 8px;
     white-space: nowrap;
     flex-shrink: 0;
   }
 
   .nav_r {
-    gap: 10px;
     flex-shrink: 0;
+    gap: 10px;
+  }
+
+  .nav_r img {
+    width: 17px;
+    height: 17px;
   }
 
   main {
-    flex-direction: column;
-    padding: 36px 0 0;
-    gap: 32px;
+    flex-direction: column-reverse;
+    padding: 32px 0 0;
+    gap: 28px;
     align-items: center;
     text-align: center;
   }
 
   .main_l {
     padding-top: 0;
+    width: 100%;
     align-items: center;
     gap: 18px;
   }
@@ -570,29 +601,27 @@ main {
     font-size: 32px;
   }
 
-  .main_l p br,
-  .section2 p:nth-child(2) br,
-  .quti_l p br,
-  .section3 .p1 br,
-  .qolip_min p br,
-  .naVV p br,
-  .tepa p br {
-    display: none;
-  }
-
   .main_l button {
     width: 100%;
     max-width: 307px;
   }
 
+  .main_r {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
   .main_r img {
-    max-width: 100%;
+    max-width: 280px;
+    width: 100%;
     height: auto;
   }
 
   .foot {
     padding: 0;
-    margin-top: 24px;
+    margin-top: 28px;
+    align-items: center;
   }
 
   .main_p {
@@ -602,9 +631,10 @@ main {
   }
 
   .main_p button {
-    width: calc(50% - 12px);
+    width: calc(50% - 10px);
     min-width: 130px;
   }
+
 
   .section2 {
     padding: 56px 18px;
@@ -615,21 +645,43 @@ main {
   .quti3 {
     flex-direction: column;
     height: auto;
-    padding: 28px 0;
+    padding: 32px 0;
     gap: 20px;
+    align-items: center;
     text-align: center;
+  }
+
+  .quti2 {
+    flex-direction: column-reverse;
   }
 
   .quti_l {
     width: 100%;
     align-items: center;
+    gap: 14px;
+  }
+
+  .quti_l button:nth-child(4) {
+    width: auto;
+    min-width: 180px;
+    height: 40px;
+    padding: 0 18px;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .quti_r {
+    width: 100%;
   }
 
   .quti_r img {
-    max-width: 100%;
+    width: 100%;
     height: auto;
+    border-radius: 8px;
+    display: block;
   }
 
+  
   .section3 {
     height: auto;
     padding: 56px 18px;
@@ -649,16 +701,17 @@ main {
     padding: 24px 20px 24px 32px;
   }
 
+  
   .section4 {
     height: auto;
     margin-bottom: 40px;
-    padding: 0 16px;
+    padding: 48px 16px 0;
   }
 
   .main_o {
     flex-direction: column;
-    padding: 36px 0 0;
-    gap: 28px;
+    padding: 28px 0 0;
+    gap: 24px;
     align-items: center;
   }
 
@@ -668,14 +721,17 @@ main {
   }
 
   .main_u {
+    width: 100%;
     align-items: center;
     text-align: center;
   }
 
   .main_u img {
-    max-width: 100%;
+    width: 100%;
     height: auto;
+    border-radius: 8px;
   }
+
 
   .section5 {
     height: auto;
@@ -687,5 +743,16 @@ main {
   .orta button {
     width: 100%;
     max-width: 350px;
+  }
+
+ 
+  .main_l p br,
+  .section2 p:nth-child(2) br,
+  .quti_l p br,
+  .section3 .p1 br,
+  .qolip_min p br,
+  .naVV p br,
+  .tepa p br {
+    display: none;
   }
 }
